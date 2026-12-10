@@ -83,26 +83,21 @@ Clique na imagem para abrir o vídeo em resolução original.
 
 #### Prints
 
-<!-- INÍCIO: PRINTS. Salve as imagens em docs/evidences/ e troque cada "_[Inserir print]_" por:
-     ![Descrição da imagem](evidences/nome-do-arquivo.png) -->
+**1. Cadastro com perfil comum (`00:12`)**
 
-**1. Cadastro com perfil comum (`00:05`)**
+![Cadastro concluído com a opção de administrador desmarcada](evidences/bug01-01-cadastro-usuario-comum.png)
 
-_[Inserir print]_
+**2. Sessão do usuário comum no Local Storage (`00:18`)**
 
-**2. Sessão do usuário comum no Local Storage (`00:16`)**
+![Local Storage com o e-mail do usuário comum](evidences/bug01-02-local-storage.png)
 
-_[Inserir print]_
+**3. Área administrativa acessada pela URL (`00:31`)**
 
-**3. Área administrativa acessada pela URL (`00:28`)**
+![Lista de usuários da área administrativa aberta pelo usuário comum](evidences/bug01-03-area-administrativa.png)
 
-_[Inserir print]_
+**4. Usuário excluído da lista (`00:49`)**
 
-**4. Usuário excluído da lista (`00:45`)**
-
-_[Inserir print]_
-
-<!-- FIM: PRINTS -->
+![Lista de usuários sem Teste1234 após a exclusão](evidences/bug01-04-usuario-excluido.png)
 
 ### Correção sugerida
 
